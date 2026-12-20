@@ -48,6 +48,8 @@ Complete the look with the separately distributed [IDM Prism Toolbar](https://gi
 
 [Toolbar downloads](https://github.com/Firely0/IDM-Prism-Toolbar/releases/latest) · [Toolbar installation guide](https://github.com/Firely0/IDM-Prism-Toolbar)
 
+![Prism Toolbar](prism-toolbar-windhawk.png)
+
 ## Prism Bridge
 
 ![Prism Bridge](screenshots/prism-bridge.webp)
