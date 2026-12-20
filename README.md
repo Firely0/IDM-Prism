@@ -20,9 +20,19 @@ Prism extends IDM's native dark mode with a consistent dark palette, refined ico
 | Floating UI | Redesigned browser download panels, tooltips and video quality menus (experimental). |
 | Prism Bridge | Optional Debrid integration with Real-Debrid and experimental AllDebrid and Premiumize adapters. |
 
-## Preview
+## Screenshots
 
-![IDM Prism with optional Prism Toolbar](prism-toolbar-windhawk.png)
+### Main interface
+
+![IDM Prism with the optional Prism Toolbar](screenshots/main-interface.webp)
+
+### Expanded dark mode
+
+| Download dialog | Floating download panel |
+| :---: | :---: |
+| ![Download dialog](screenshots/download-dialog.webp) | ![Floating download panel](screenshots/floating-ui.webp) |
+| **Scheduler** | **Site Grabber** |
+| ![Scheduler](screenshots/scheduler.webp) | ![Site Grabber](screenshots/site-grabber.webp) |
 
 ## Installation
 
@@ -39,6 +49,8 @@ Complete the look with the separately distributed [IDM Prism Toolbar](https://gi
 [Toolbar downloads](https://github.com/Firely0/IDM-Prism-Toolbar/releases/latest) · [Toolbar installation guide](https://github.com/Firely0/IDM-Prism-Toolbar)
 
 ## Prism Bridge
+
+![Prism Bridge](screenshots/prism-bridge.webp)
 
 Optional integration for supported link conversion and IDM queue submission. Disabled by default; automatic conversion is opt-in.
 
