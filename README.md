@@ -22,7 +22,7 @@ Prism extends IDM's native dark mode with a consistent dark palette, refined ico
 
 ## Preview
 
-![IDM Prism with optional Prism Toolbar](https://raw.githubusercontent.com/Firely0/IDM-Prism-Toolbar/main/prism-toolbar-windhawk.png)
+![IDM Prism with optional Prism Toolbar](prism-toolbar-windhawk.png)
 
 ## Installation
 
@@ -65,7 +65,7 @@ Do not share private download URLs, account details, API keys or unredacted logs
 
 ## Credits and licensing
 
-Maintained by [Firely0](https://github.com/Firely0). The separately distributed Prism Toolbar artwork is licensed under CC BY 4.0; the main mod's source license has not yet been selected.
+Maintained by [Firely0](https://github.com/Firely0). Original Prism artwork is licensed under [CC BY 4.0](LICENSE-ASSETS), matching the separately distributed Prism Toolbar. The mod source license has not yet been selected. Third-party software and trademarks are excluded.
 
 ## Disclaimer
 
