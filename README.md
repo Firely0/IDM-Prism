@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Firely0/IDM-Prism-Toolbar/main/Prism-128.png" alt="IDM Prism logo" width="128" height="128">
+  <img src="Prism-128.png" alt="IDM Prism logo" width="128" height="128">
 </p>
 
 <h1 align="center">IDM Prism</h1>
@@ -27,11 +27,10 @@ Prism extends IDM's native dark mode with a consistent dark palette, refined ico
 ## Installation
 
 1. Install [Windhawk](https://windhawk.net/) and Internet Download Manager.
-2. Once Prism is available in Windhawk, search for **IDM Prism** and install the mod. For preview source builds, use Windhawk's local mod editor and compile the supplied `.wh.cpp` file.
-3. Enable IDM's native dark mode for the best appearance.
-4. Configure Prism's appearance, icons, dialogs and optional features in Windhawk settings. Restart IDM if necessary.
-
-This repository is currently in preparation; a downloadable build and Windhawk listing are not yet provided here.
+2. Download the IDM Prism `.wh.cpp` mod source from this GitHub repository.
+3. In Windhawk, create a new local mod, open the downloaded source in a text editor and replace the default mod code with its contents.
+4. Compile the mod and enable it in Windhawk.
+5. Enable IDM's native dark mode for the best appearance. Configure Prism's optional features in the mod settings and restart IDM if necessary.
 
 ### Optional companion — Prism Toolbar
 
