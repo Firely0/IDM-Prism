@@ -79,7 +79,11 @@ Do not share private download URLs, account details, API keys or unredacted logs
 
 ## Credits and licensing
 
-Maintained by [Firely0](https://github.com/Firely0). Original Prism artwork is licensed under [CC BY 4.0](LICENSE-ASSETS), matching the separately distributed Prism Toolbar. The mod source license has not yet been selected. Third-party software and trademarks are excluded.
+Maintained by [Firely0](https://github.com/Firely0). The IDM Prism mod source code is licensed under the [GNU General Public License v3.0 only (GPL-3.0-only)](LICENSE).
+
+Original Prism artwork, including the logo and original icons, is licensed separately under [CC BY 4.0](LICENSE-ASSETS), matching the separately distributed Prism Toolbar.
+
+Third-party software, artwork and trademarks are not relicensed by this project and remain subject to their respective terms.
 
 ## Disclaimer
 
