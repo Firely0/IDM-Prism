@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Expanded dark mode and interface enhancements for Internet Download Manager.</strong></p>
 
-<p align="center">Preview 0.18.26 · Windhawk · Windows</p>
+<p align="center">Preview 0.18.34 · Windhawk · Windows</p>
 
 Prism extends IDM's native dark mode with a consistent dark palette, refined icons and redesigned browser download panels. It preserves native IDM functionality and does not modify its binaries or download engine.
 
@@ -63,6 +63,9 @@ Optional integration for supported link conversion and IDM queue submission. Dis
 Credentials are stored in Windows Credential Manager. Submitted links and credentials are sent over HTTPS to the selected provider. The preview does not implement telemetry or periodic network polling. Conversion support depends on the provider and host.
 
 ## Compatibility
+
+> [!WARNING]
+> **Known conflict — Win32 Modernizer (Windhawk):** It can override the Floating UI video-quality menu background, making text difficult to read. Disable Win32 Modernizer if this occurs. Excluding `IDMan.exe` and `IEMonitor.exe` did not resolve the conflict in testing. Compatibility is not currently guaranteed.
 
 Developed for IDM 6.43 on Windows. Other versions, languages, architectures and display scaling configurations require further testing. Some styling features are experimental.
 
