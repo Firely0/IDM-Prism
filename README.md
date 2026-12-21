@@ -1,93 +1,56 @@
-<p align="center">
-  <img src="Prism-128.png" alt="IDM Prism logo" width="128" height="128">
-</p>
+# ![Prism](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/Prism-128.png) IDM Prism
 
-<h1 align="center">IDM Prism</h1>
+**A modern dark interface for Internet Download Manager.**
 
-<p align="center"><strong>Expanded dark mode and interface enhancements for Internet Download Manager.</strong></p>
-
-<p align="center">Preview 0.18.34 · Windhawk · Windows</p>
-
-Prism extends IDM's native dark mode with a consistent dark palette, refined icons and redesigned browser download panels. It preserves native IDM functionality and does not modify its binaries or download engine.
+Public Preview · 0.20.0
 
 ## Features
 
-| Feature | Description |
-| --- | --- |
-| Expanded Dark Mode | Dark download list, category sidebar, menus, headers and supported scrollbars. |
-| Prism Icons | Redesigned category, queue and dialog icons, with optional title-bar icons. |
-| Dialog Styling | Extended styling for supported confirmation prompts, Scheduler, Site Grabber and other helper windows. |
-| Floating UI | Redesigned browser download panels, tooltips and video quality menus (experimental). |
-| Prism Bridge | Optional Debrid integration with Real-Debrid and experimental AllDebrid and Premiumize adapters. |
+- Refined dark mode, icons, menus and download dialogs.
+- Rounded progress bars with smooth visual transitions.
+- Optional Prism Bridge for Debrid links and cloud torrents.
+- Download status tracking and optional desktop app integration.
+
+## What's new
+
+- Redesigned Prism Bridge with improved navigation and saved history.
+- Improved torrent and magnet link management.
+- Better download status and resume tracking.
+- New Island-inspired progress bar.
+- Interface fixes and improvements.
 
 ## Screenshots
 
-### Main interface
+![Main interface](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/screenshots/main-interface.webp)
 
-![IDM Prism with the optional Prism Toolbar](screenshots/main-interface.webp)
-
-### Expanded dark mode
-
-| Download dialog | Floating download panel |
-| :---: | :---: |
-| ![Download dialog](screenshots/download-dialog.webp) | ![Floating download panel](screenshots/floating-ui.webp) |
+| Download dialog | Floating UI |
+| --- | --- |
+| ![Download dialog](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/screenshots/download-dialog.webp) | ![Floating UI](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/screenshots/floating-ui.webp) |
 | **Scheduler** | **Site Grabber** |
-| ![Scheduler](screenshots/scheduler.webp) | ![Site Grabber](screenshots/site-grabber.webp) |
-
-## Installation
-
-1. Install [Windhawk](https://windhawk.net/) and Internet Download Manager.
-2. Download the IDM Prism `.wh.cpp` mod source from this GitHub repository.
-3. In Windhawk, create a new local mod, open the downloaded source in a text editor and replace the default mod code with its contents.
-4. Compile the mod and enable it in Windhawk.
-5. Enable IDM's native dark mode for the best appearance. Configure Prism's optional features in the mod settings and restart IDM if necessary.
-
-### Optional companion — Prism Toolbar
-
-Complete the look with the separately distributed [IDM Prism Toolbar](https://github.com/Firely0/IDM-Prism-Toolbar), which uses IDM's native toolbar customization system. Both projects can be used independently.
-
-[Toolbar downloads](https://github.com/Firely0/IDM-Prism-Toolbar/releases/latest) · [Toolbar installation guide](https://github.com/Firely0/IDM-Prism-Toolbar)
-
-![Prism Toolbar](prism-toolbar-windhawk.png)
+| ![Scheduler](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/screenshots/scheduler.webp) | ![Site Grabber](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/screenshots/site-grabber.webp) |
 
 ## Prism Bridge
 
-![Prism Bridge](screenshots/prism-bridge.webp)
+![Prism Bridge](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/screenshots/prism-bridge.webp)
 
-Optional integration for supported link conversion and IDM queue submission. Disabled by default; automatic conversion is opt-in.
+Enable Prism Bridge in Windhawk settings, then open it from IDM's menu. Connect your Debrid account to convert links and manage downloads. Real-Debrid supports cloud torrents; AllDebrid and Premiumize are experimental.
 
-- Real-Debrid — default provider
-- AllDebrid — experimental
-- Premiumize — experimental
+## Installation
 
-Credentials are stored in Windows Credential Manager. Submitted links and credentials are sent over HTTPS to the selected provider. The preview does not implement telemetry or periodic network polling. Conversion support depends on the provider and host.
+1. Install IDM and Windhawk.
+2. Open the [latest mod source](https://github.com/Firely0/IDM-Prism/releases/latest) in Windhawk and compile it.
+3. Enable IDM's native dark mode if needed.
 
-## Compatibility
+Designed for IDM 6.43. Download status tracking may occasionally be delayed or unavailable.
 
-> [!WARNING]
-> **Known conflict — Win32 Modernizer (Windhawk):** It can override the Floating UI video-quality menu background, making text difficult to read. Disable Win32 Modernizer if this occurs. Excluding `IDMan.exe` and `IEMonitor.exe` did not resolve the conflict in testing. Compatibility is not currently guaranteed.
+## Prism Toolbar
 
-Developed for IDM 6.43 on Windows. Other versions, languages, architectures and display scaling configurations require further testing. Some styling features are experimental.
+Complete the look with the optional [Prism Toolbar](https://github.com/Firely0/IDM-Prism-Toolbar).
 
-- If surfaces remain light, enable IDM's native dark mode.
-- If conflicts occur, temporarily disable other IDM styling mods or exclude IDM from them.
-- If IDM closes unexpectedly, disable Prism and restart IDM.
-- To revert the theme, disable Prism and restart IDM. Restart Explorer if browser panel styling remains.
+![Prism Toolbar](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/prism-toolbar-windhawk.png)
 
-## Reporting issues
+## Links
 
-Use [GitHub Issues](https://github.com/Firely0/IDM-Prism/issues) and include your IDM version, Windows build, Windhawk version, display scaling, enabled mods and reproduction steps. Diagnostic logs can be enabled in the mod's Advanced & Diagnostics settings.
+[Project](https://github.com/Firely0/IDM-Prism) · [Report an issue](https://github.com/Firely0/IDM-Prism/issues) · [Developer API documentation](https://github.com/Firely0/IDM-Prism/blob/main/API.md)
 
-Do not share private download URLs, account details, API keys or unredacted logs.
-
-## Credits and licensing
-
-Maintained by [Firely0](https://github.com/Firely0). The IDM Prism mod source code is licensed under the [GNU General Public License v3.0 only (GPL-3.0-only)](LICENSE).
-
-Original Prism artwork, including the logo and original icons, is licensed separately under [CC BY 4.0](LICENSE-ASSETS), matching the separately distributed Prism Toolbar.
-
-Third-party software, artwork and trademarks are not relicensed by this project and remain subject to their respective terms.
-
-## Disclaimer
-
-Independent community project; not affiliated with or endorsed by Internet Download Manager or its publisher. IDM must be installed and licensed separately. This preview is not guaranteed compatible with every configuration.
+Unofficial community mod by Firely0. IDM is required separately. [GPL-3.0-only](https://github.com/Firely0/IDM-Prism/blob/main/LICENSE) · [Artwork: CC BY 4.0](https://github.com/Firely0/IDM-Prism/blob/main/LICENSE-ASSETS).
