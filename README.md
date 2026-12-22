@@ -38,14 +38,14 @@ Enable Prism Bridge in Windhawk settings, then open it from IDM's menu. Connect 
 ## Installation
 
 1. Install IDM and Windhawk.
-2. Open the [latest mod source](https://github.com/Firely0/IDM-Prism/releases/latest) in Windhawk and compile it.
+2. Download `IDM-Prism-0.20.0.wh.cpp` from **Assets** on the [0.20.0 preview release](https://github.com/Firely0/IDM-Prism/releases/tag/v0.20.0), then open and compile it in Windhawk.
 3. Enable IDM's native dark mode if needed.
 
 Designed for IDM 6.43. Download status tracking may occasionally be delayed or unavailable.
 
 ## Prism Toolbar
 
-Complete the look with the optional [Prism Toolbar](https://github.com/Firely0/IDM-Prism-Toolbar).
+The optional Prism Toolbar is shown below. It isn't available for public download yet.
 
 ![Prism Toolbar](https://raw.githubusercontent.com/Firely0/IDM-Prism/main/prism-toolbar-windhawk.png)
 
